@@ -1,0 +1,48 @@
+{
+  "skill_name": "architecture-designer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to create an ARCHITECTURE.md for my new project. It's a SaaS web app that lets small restaurants manage their online orders and menus. The backend will be Node.js with Express, the frontend is React, and we're storing data in PostgreSQL. We expect maybe 50-200 restaurants using it at launch, so nothing massive. Help me write the architecture doc.",
+      "expected_output": "The skill guides the user section by section through Overview, Design Principles, Architecture Patterns, Technology Stack, Project Structure, and Boundaries. It asks confirmation after each section before proceeding. Final output is a well-formed ARCHITECTURE.md with exactly those six sections.",
+      "files": [],
+      "assertions": [
+        "The skill asks 'is this a new project or existing' OR infers it's new from context and proceeds accordingly",
+        "The skill works through sections one at a time, not all at once",
+        "The skill asks for confirmation after drafting each section before moving on",
+        "The final ARCHITECTURE.md contains exactly the six required sections: Overview, Design Principles, Architecture Patterns, Technology Stack, Project Structure, Boundaries",
+        "The Technology Stack section uses bullet format with versions",
+        "The Architecture Patterns section includes a justification, not just a label",
+        "Design Principles are specific and actionable (not generic like 'write clean code')"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Help me document the architecture of my existing Python project. It's an internal data pipeline that ingests CSV files from S3, transforms them, and loads results into a Redshift data warehouse. We use Airflow to schedule everything.",
+      "expected_output": "The skill analyzes the described project context (treating it as an existing system), identifies the ETL pipeline pattern, confirms understanding with the user, then walks through each section. It reverse-engineers from the described structure rather than asking basic questions already answered.",
+      "files": [],
+      "assertions": [
+        "The skill identifies this as an existing project and follows the existing-project workflow",
+        "The skill does NOT ask about technologies that were already mentioned (Python, S3, Airflow, Redshift)",
+        "The skill identifies the ETL/pipeline architecture pattern",
+        "The skill asks confirmation before proceeding to section drafting",
+        "The final output contains exactly the six required sections",
+        "The Boundaries section mentions communication between pipeline stages (e.g. S3 → transform → Redshift)"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I need an architecture document for a new mobile app. It's a fitness tracker where users log workouts and see progress over time. I want to build it with React Native. I'm not sure about the backend yet.",
+      "expected_output": "The skill handles the uncertainty gracefully — offers backend options with trade-offs when the user says they're unsure, proceeds section by section, marks uncertain technology choices as 'TBD' rather than silently guessing, and produces a complete ARCHITECTURE.md.",
+      "files": [],
+      "assertions": [
+        "The skill asks for or gathers project context (name, goal, scale, users) for the new project",
+        "When backend is unclear, the skill offers 2-3 sensible options with brief trade-offs instead of getting stuck",
+        "The Technology Stack section marks uncertain items as '(version TBD)' or similar rather than guessing",
+        "The skill proceeds section by section with confirmation steps",
+        "The final output contains exactly the six required sections",
+        "The Overview section mentions the target users (fitness app users logging workouts)"
+      ]
+    }
+  ]
+}
