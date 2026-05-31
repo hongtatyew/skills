@@ -41,3 +41,5 @@ out/
 
 # Workspaces
 *-workspace/
+
+.agents/

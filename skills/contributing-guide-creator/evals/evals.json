@@ -1,0 +1,23 @@
+{
+  "skill_name": "contributing-guide-creator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm starting a new TypeScript project with React and I've already set up Prettier and Jest. Can you help me create a CONTRIBUTING.md file in the .github folder? I want it to cover style, branching, commits, and testing.",
+      "expected_output": "A .github/CONTRIBUTING.md file that correctly identifies TypeScript/React, suggests using Prettier for style and Jest for testing, and asks the user about branching and commit preferences.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "My Python project uses Flake8 for linting and Pytest for tests. We use GitFlow for our branching strategy and Conventional Commits. Please generate a CONTRIBUTING.md in .github/.",
+      "expected_output": "A .github/CONTRIBUTING.md file that incorporates Flake8, Pytest, GitFlow, and Conventional Commits without needing to ask the user for these specific details since they were provided.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I need a CONTRIBUTING.md file in .github/. I don't have any tools set up yet, but I want my contributors to use a very specific commit format: '[TICKET-ID] Description'. Also, we use Trunk-based development.",
+      "expected_output": "A .github/CONTRIBUTING.md file that documents the custom commit format and Trunk-based development, while asking the user about style and testing preferences since no tools were detected.",
+      "files": []
+    }
+  ]
+}

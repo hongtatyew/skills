@@ -1,0 +1,23 @@
+{
+  "skill_name": "readme-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a React + TypeScript project in this folder. Can you generate a README for it? The project is called 'TaskFlow' — it's a task management web app with user authentication, drag-and-drop boards, and real-time collaboration.",
+      "expected_output": "A README.md with About, Built With (React, TypeScript, Tailwind CSS badges), Getting Started (npm install, npm run dev), Usage (how to use the app), and badge links. No Contributing section unless requested.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Generate a README for my Python project. It's a data analysis pipeline that reads CSV files, runs statistical models using pandas and scikit-learn, and outputs visualizations with matplotlib. The repo is at github.com/hongtat/data-pipeline.",
+      "expected_output": "A README.md with About, Built With (Python, pandas, scikit-learn, matplotlib badges), Getting Started (pip install, how to run the pipeline), Usage (example commands), and GitHub badge links. No Contributing section.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you write a README for my Go CLI tool? It's called 'logview' and it parses and filters log files. The repo is github.com/hongtat/logview. I'd also like a Contributing section that points to .github/CONTRIBUTING.md.",
+      "expected_output": "A README.md with About, Built With (Go badge), Getting Started (go build, go install), Usage (CLI commands and examples), Contributing (linking to .github/CONTRIBUTING.md), and GitHub badge links.",
+      "files": []
+    }
+  ]
+}
